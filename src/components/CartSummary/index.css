@@ -1,0 +1,29 @@
+.cart-summary-main-container {
+  display: flex;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  height: 35px;
+  width: 200px;
+  border: 0px;
+  border-radius: 2px;
+  color: white;
+}
+
+.total-price {
+  font-weight: bold;
+  font-size: 22px;
+  color: black;
+}
+
+.order-total-title {
+  color: #616e7c;
+  font-size: 22px;
+}
+
+.cart-list-length {
+   color: #616e7c;
+}
