@@ -49,6 +49,9 @@ class App extends Component {
           return eachItem
         }),
       }))
+    }else {
+      const updatedCartList = cartList.filter(eachItem => eachItem.id !== id)
+      this.setState({cartList: updatedCartList})
     }
   }
 

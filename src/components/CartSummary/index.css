@@ -25,5 +25,62 @@
 }
 
 .cart-list-length {
-   color: #616e7c;
+  color: #616e7c;
+}
+
+.modal-controller-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal {
+  background-color: white;
+  color: black;
+  width: 40%;
+  padding: 10px 15px;
+  box-shadow: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+.radio-input {
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.payment-success-view-container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+}
+
+.disabled-btn {
+  background-color: #ccc;
+  color: #666;
+  width: 100%;
+  height: 35px;
+  border-radius: 7px;
+  cursor: not-allowed;
+  opacity: 0.2;
+}
+
+.confirm-order-btn {
+  background-color: #0b69ff;
+  border-radius: 7px;
+  color: white;
+  width: 100%;
+  height: 35px;
 }
